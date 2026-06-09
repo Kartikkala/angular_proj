@@ -1,0 +1,16 @@
+<div class="container">
+  <div class="board" *ngIf="hasFetched$ | async">
+    <app-list-column name="New"
+                     [repairs]="newRepairs$"
+                     [canAdvance]="true"
+                     (advanceRepair)="advanceCarRepair($event)"></app-list-column>
+    <app-list-column name="In Progress"
+                     [repairs]="inProgressRepairs$"
+                     [canAdvance]="true"
+                     (advanceRepair)="advanceCarRepair($event)"></app-list-column>
+    <app-list-column name="Done"
+                     [repairs]="doneRepairs$"></app-list-column>
+  </div>
+
+  <mat-spinner *ngIf="isFetching$ | async"></mat-spinner>
+</div>
