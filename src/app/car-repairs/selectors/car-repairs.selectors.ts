@@ -11,52 +11,20 @@ export const selectCarRepairsListState = createSelector(
   state => state[fromCarRepairsList.carRepairsListFeatureKey],
 );
 
-export const selectIsFetching = createSelector(
-  selectCarRepairsListState,
-  state => state.isFetching,
-);
+export const selectIsFetching = undefined; // TODO: implement
 
-export const selectIsFetchingNeeded = createSelector(
-  selectCarRepairsListState,
-  state => !state.hasFetched && !state.isFetching && !state.hasError,
-);
+export const selectIsFetchingNeeded = undefined; // TODO: implement
 
-export const selectAllCarRepairs = createSelector(
-  selectCarRepairsListState,
-  fromCarRepairsList.selectAll,
-);
+export const selectAllCarRepairs = undefined; // TODO: implement
 
-export const selectNewRepairs = createSelector(
-  selectAllCarRepairs,
-  repairs => repairs.filter(r => r.state === 'New'),
-);
+export const selectNewRepairs = undefined; // TODO: implement
 
-export const selectInProgressRepairs = createSelector(
-  selectAllCarRepairs,
-  repairs => repairs.filter(r => r.state === 'In progress'),
-);
+export const selectInProgressRepairs = undefined; // TODO: implement
 
-export const selectDoneRepairs = createSelector(
-  selectAllCarRepairs,
-  repairs => repairs.filter(r => r.state === 'Done'),
-);
+export const selectDoneRepairs = undefined; // TODO: implement
 
-export const selectTotalOfNewCarRepairs = createSelector(
-  selectNewRepairs,
-  repairs => repairs.length,
-);
+export const selectTotalOfNewCarRepairs = undefined; // TODO: implement
 
-export const selectTotalOfInProgressCarRepairs = createSelector(
-  selectInProgressRepairs,
-  repairs => repairs.length,
-);
+export const selectTotalOfInProgressCarRepairs = undefined; // TODO: implement
 
-export const selectTotalOfDoneCarRepairs = createSelector(
-  selectDoneRepairs,
-  repairs => repairs.length,
-);
-
-export const selectHasFetched = createSelector(
-  selectCarRepairsListState,
-  state => state.hasFetched,
-);
+export const selectTotalOfDoneCarRepairs = undefined; // TODO: implement

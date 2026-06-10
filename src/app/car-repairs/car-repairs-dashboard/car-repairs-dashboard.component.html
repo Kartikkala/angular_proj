@@ -3,17 +3,16 @@
     <mat-card-title>Car Repairs Statistics</mat-card-title>
   </mat-card-header>
   <mat-card-content>
-    <ng-container *ngIf="hasFetched$ | async">
+    <ng-container>
       <app-dashboard-statistic
-        [label]="'To do'"
-        [value]="totalNew$ | async"></app-dashboard-statistic>
+        [label]="'To do'"></app-dashboard-statistic>
       <app-dashboard-statistic
-        [label]="'In Progress'"
-        [value]="totalInProgress$ | async"></app-dashboard-statistic>
+        [label]="'In Progress'"></app-dashboard-statistic>
       <app-dashboard-statistic
-        [label]="'Done'"
-        [value]="totalDone$ | async"></app-dashboard-statistic>
+        [label]="'Done'"></app-dashboard-statistic>
     </ng-container>
-    <mat-spinner *ngIf="isFetching$ | async"></mat-spinner>
+    <mat-spinner></mat-spinner>
   </mat-card-content>
 </mat-card>
+
+
